@@ -1,0 +1,7 @@
+{
+  "name": "luxe-stripe-backend",
+  "version": "1.0.0",
+  "dependencies": {
+    "stripe": "^14.14.0"
+  }
+}
